@@ -1,0 +1,10 @@
+$primary-color: tomato;
+$primary-font: sans-serif, "cursive";
+
+
+
+body{
+    padding: 1em;
+    background: $primary-color;
+    font-family: $primary-font;
+}
